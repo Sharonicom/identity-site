@@ -121,11 +121,6 @@ body {
   font-size: 16px;
 }
 
-/* The title sits over the photos: let clicks pass through to the linked photo */
-.title {
-  pointer-events: none;
-}
-
 /* Desktop 5 places the title 0.5px above centre */
 .hero[data-layout="trio"] .title {
   top: calc(50% - 0.5px);
