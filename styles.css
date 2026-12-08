@@ -121,6 +121,11 @@ body {
   font-size: 16px;
 }
 
+/* The title sits over the photos: let clicks pass through to the linked photo */
+.title {
+  pointer-events: none;
+}
+
 /* Desktop 5 places the title 0.5px above centre */
 .hero[data-layout="trio"] .title {
   top: calc(50% - 0.5px);
@@ -214,4 +219,15 @@ body {
   transform: translateX(-50%);
   width: 711px;
   height: 782px;
+}
+
+/* The single photo is a link to the Collective Shade project */
+.photo--link {
+  display: block;
+  cursor: pointer;
+}
+
+.photo--link:focus-visible {
+  outline: 1px solid var(--color-text);
+  outline-offset: -6px;
 }
